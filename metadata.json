@@ -1,0 +1,6 @@
+{
+  "name": "MAISON AURELIA",
+  "description": "International luxury multi-category flagship storefront powered by Shopify Storefront API with Arabic RTL and English LTR support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
